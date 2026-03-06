@@ -1,0 +1,14 @@
+<h2>Comments</h2>
+
+<form method="POST">
+
+<input name="comment">
+<button>Add Comment</button>
+
+</form>
+
+<hr>
+
+{% for c in comments %}
+<p>{{c[0]|safe}}</p>
+{% endfor %}
